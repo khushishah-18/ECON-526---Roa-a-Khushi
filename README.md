@@ -24,11 +24,16 @@ Did the legalization of recreational cannabis in Canada in 2018 causally affect 
 4. Conducted placebo and robustness checks
 
 ## Key Findings
-1. Estimated decline in labour productivity of approximately $0.43 USD per hour worked by 2023
 
-2. Effect is not statistically significant, indicating limited evidence of an aggregate productivity impact. Insignificance also be attributed to a short post-treatment period.
+1. No evidence of an effect on aggregate labour productivity: Canada's gap relative to its synthetic control is small, mixed in sign across 2019–2023, and not unusual relative to the placebo distribution
 
-# Notes
+2. The estimated gap in 2023 is about -$0.43 USD per hour worked, and is not statistically significant
 
-This project was completed as part of academic coursework and is intended to demonstrate applied causal inference and data analysis skills.
+3. The short post-treatment period limits what the method can detect
+
+![Gap in labour productivity between Canada and its synthetic control, 1997 to 2023](figures/canada_gap.png)
+
+## Notes
+
+This project was completed by Roa'a Hamed and Khushi Shah for ECON 526 at UBC. It is intended to demonstrate applied causal inference and data analysis skills.
 
